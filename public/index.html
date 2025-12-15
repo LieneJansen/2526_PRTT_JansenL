@@ -1,0 +1,108 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS</title>
+
+    <!-- ✅ Tailwind CSS toegevoegd (zonder layout-wijzigingen) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Externe CSS -->
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="assets/flexboxes.css">
+    <link rel="stylesheet" href="assets/nav.css">
+    <link rel="stylesheet" href="assets/typography.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('achtergrondfoto.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .info-box {
+            background-color: rgb(209, 199, 252);
+            padding: 50px 30px;
+            border-radius: 20px;
+            max-width: 1000px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.3);
+        }
+
+        .info-box h1 {
+            font-size: 32px;
+            margin-top: 0;
+        }
+
+        .button-wrapper {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .fun-button {
+            padding: 25px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #6b34f6;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            transition: 0.25s;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .fun-button:hover {
+            transform: scale(1.05);
+            background: #9a6bff;
+            box-shadow: 0 0 20px rgba(106, 13, 173, 0.7);
+        }
+
+        @media (max-width: 900px) {
+            .button-wrapper {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .button-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="info-box">
+    <h1>Liene Jansen projectdocumentatie PRTT</h1>
+
+    <div class="button-wrapper">
+        <a class="fun-button" href="Lesweek1.html">Lesweek 1</a>
+        <a class="fun-button" href="Lesweek2.html">Lesweek 2</a>
+        <a class="fun-button" href="Lesweek3.html">Lesweek 3</a>
+        <a class="fun-button" href="Lesweek4.html">Lesweek 4</a>
+        <a class="fun-button" href="Lesweek5.html">Lesweek 5</a>
+        <a class="fun-button" href="Lesweek6.html">Lesweek 6</a>
+        <a class="fun-button" href="Lesweek7.html">Lesweek 7</a>
+        <a class="fun-button" href="Lesweek8.html">Lesweek 8</a>
+        <a class="fun-button" href="Lesweek9.html">Lesweek 9</a>
+        <a class="fun-button" href="Lesweek10.html">Lesweek 10</a>
+        <a class="fun-button" href="Lesweek11.html">Lesweek 11</a>
+        <a class="fun-button" href="Lesweek12.html">Lesweek 12</a>
+        <a class="fun-button" href="Lesweek13.html">Lesweek 13</a>
+    </div>
+</div>
+
+</body>
+</html>
